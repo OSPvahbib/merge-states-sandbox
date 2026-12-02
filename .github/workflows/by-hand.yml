@@ -1,0 +1,16 @@
+name: by-hand
+on:
+  workflow_dispatch:
+    inputs:
+      outcome:
+        description: pass or fail
+        required: false
+        default: pass
+permissions: {}
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: sleep 20
+      - run: test "${{ inputs.outcome }}" != "fail"
