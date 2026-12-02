@@ -1,9 +1,0 @@
-name: plain
-on: workflow_dispatch
-permissions: {}
-jobs:
-  quick:
-    runs-on: ubuntu-latest
-    timeout-minutes: 3
-    steps:
-      - run: sleep 20
